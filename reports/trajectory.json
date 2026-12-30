@@ -1,0 +1,42 @@
+{
+  "node": "v26.13.0",
+  "browser": "161.0.8219.4",
+  "checks": [
+    {
+      "node": {
+        "frames": 1290,
+        "balls": 88,
+        "exits": 290,
+        "entries": 296,
+        "illegal": 0,
+        "sha256": "5a7fd4299d02c9630f8f40456aa05e0cb1faf856729512440d9d01671db8f5ae"
+      },
+      "chrome": {
+        "frames": 1290,
+        "balls": 88,
+        "exits": 290,
+        "entries": 296,
+        "illegal": 0,
+        "sha256": "5a7fd4299d02c9630f8f40456aa05e0cb1faf856729512440d9d01671db8f5ae"
+      }
+    },
+    {
+      "node": {
+        "frames": 1290,
+        "balls": 128,
+        "exits": 394,
+        "entries": 399,
+        "illegal": 0,
+        "sha256": "9e9706ef0df1a54fe4809b96c3d072ac47bc3e31fa75154b659bf0e4c99b8a66"
+      },
+      "chrome": {
+        "frames": 1290,
+        "balls": 128,
+        "exits": 394,
+        "entries": 399,
+        "illegal": 0,
+        "sha256": "9e9706ef0df1a54fe4809b96c3d072ac47bc3e31fa75154b659bf0e4c99b8a66"
+      }
+    }
+  ]
+}

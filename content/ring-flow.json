@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "sceneId": "ring-flow",
+  "sceneVersion": 2,
+  "presetId": "ring-flow-01",
+  "seed": 74192,
+  "durationSec": 43,
+  "width": 1080,
+  "height": 960,
+  "fps": 30,
+  "speed": 1,
+  "palette": ["#000000", "#FF487A", "#36D9FF", "#FFCE43", "#64F29D"],
+  "params": {
+    "ballCount": 88,
+    "gapDegrees": 38,
+    "direction": "clockwise"
+  }
+}

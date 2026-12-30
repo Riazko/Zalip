@@ -1,0 +1,154 @@
+{
+  "platform": "win32 10.0.26300",
+  "cpu": "AMD Ryzen 5 5500U with Radeon Graphics",
+  "ramBytes": 7866093568,
+  "browserVersion": "161.0.8219.4",
+  "headless": true,
+  "recipeSha256": "e2902ce77755d777a6bd32df38ed651f99d3db5b30406cd00006e1a1e6f21a01",
+  "runs": [
+    {
+      "elapsedMs": 30431,
+      "peakJsHeapBytes": 19347593,
+      "maxQueue": 4,
+      "frames": 1290,
+      "bytes": 11778574,
+      "exits": 290,
+      "entries": 296,
+      "illegal": 0,
+      "withCheckMs": 31042,
+      "sha256": "4b9cd44666f93df8297d3e23c0a80878bcf26a560e6aa2ee2a6ddcca0243b517"
+    },
+    {
+      "elapsedMs": 29205,
+      "peakJsHeapBytes": 15993924,
+      "maxQueue": 4,
+      "frames": 1290,
+      "bytes": 11785235,
+      "exits": 290,
+      "entries": 296,
+      "illegal": 0,
+      "withCheckMs": 29338,
+      "sha256": "006a703b5b50ec369c0a3c1934729682e98b9e19155f121ead2210add371c700"
+    }
+  ],
+  "sameBytes": false,
+  "repeatFile": {
+    "container": "MP4",
+    "codec": "avc1.4d4c20",
+    "width": 1080,
+    "height": 960,
+    "sar": "1:1",
+    "duration": 43,
+    "fps": 30,
+    "cfr": true,
+    "sampleCount": 1290,
+    "trackTypes": [
+      "vide"
+    ],
+    "audioTracks": 0,
+    "keyframes": 22,
+    "bytes": 11785235,
+    "decodedFormat": "I420",
+    "decodedFrames": 1290,
+    "compareMs": 48291,
+    "comparison": {
+      "resolution": "270x240",
+      "mae": 2.18893,
+      "maxMae": 2.38663,
+      "minMarginVsPrevious": 5.6693,
+      "minPreviewMotion": 6.70066,
+      "fullResolution": [
+        {
+          "frame": 0,
+          "mae": 0.97496,
+          "litPixels": 96785
+        },
+        {
+          "frame": 1,
+          "mae": 0.99999,
+          "litPixels": 96843
+        },
+        {
+          "frame": 15,
+          "mae": 1.25339,
+          "litPixels": 96755
+        },
+        {
+          "frame": 645,
+          "mae": 1.30774,
+          "litPixels": 96776
+        },
+        {
+          "frame": 1268,
+          "mae": 1.50056,
+          "litPixels": 96794
+        },
+        {
+          "frame": 1289,
+          "mae": 1.27486,
+          "litPixels": 96868
+        }
+      ]
+    }
+  },
+  "sha256": "4b9cd44666f93df8297d3e23c0a80878bcf26a560e6aa2ee2a6ddcca0243b517",
+  "file": {
+    "container": "MP4",
+    "codec": "avc1.4d4c20",
+    "width": 1080,
+    "height": 960,
+    "sar": "1:1",
+    "duration": 43,
+    "fps": 30,
+    "cfr": true,
+    "sampleCount": 1290,
+    "trackTypes": [
+      "vide"
+    ],
+    "audioTracks": 0,
+    "keyframes": 22,
+    "bytes": 11778574,
+    "decodedFormat": "I420",
+    "decodedFrames": 1290,
+    "compareMs": 52829,
+    "comparison": {
+      "resolution": "270x240",
+      "mae": 2.17264,
+      "maxMae": 2.36166,
+      "minMarginVsPrevious": 5.6673,
+      "minPreviewMotion": 6.70066,
+      "fullResolution": [
+        {
+          "frame": 0,
+          "mae": 0.97496,
+          "litPixels": 96785
+        },
+        {
+          "frame": 1,
+          "mae": 1.00868,
+          "litPixels": 96874
+        },
+        {
+          "frame": 15,
+          "mae": 1.29557,
+          "litPixels": 96769
+        },
+        {
+          "frame": 645,
+          "mae": 1.27992,
+          "litPixels": 96787
+        },
+        {
+          "frame": 1268,
+          "mae": 1.43057,
+          "litPixels": 96836
+        },
+        {
+          "frame": 1289,
+          "mae": 1.24386,
+          "litPixels": 96889
+        }
+      ]
+    }
+  }
+}

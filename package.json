@@ -1,0 +1,16 @@
+{
+  "name": "zalip-ring-flow",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node tools/server.mjs",
+    "test": "node --test tests/physics.test.mjs",
+    "test:trajectory": "node tests/e2e/compare.mjs",
+    "test:page": "node tools/standalone.mjs && node tests/e2e/page.mjs",
+    "render": "node tools/render/run.mjs",
+    "verify": "node tools/render/run.mjs --verify",
+    "preview": "node tools/standalone.mjs"
+  },
+  "engines": { "node": ">=22.12" },
+  "devDependencies": { "playwright": "1.62.1" }
+}
