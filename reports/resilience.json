@@ -1,0 +1,9 @@
+{
+  "browser": "161.0.8219.4",
+  "httpRetry": true,
+  "offlineReady": true,
+  "offlineNavigation": true,
+  "customColors": true,
+  "parameterChanges": true,
+  "noStorageNoEncoder": true
+}

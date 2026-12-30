@@ -3,7 +3,8 @@ import { geometry as g } from '../../contracts/recipe.mjs';
 const sprites = new Map();
 function bead(color) {
   if (sprites.has(color)) return sprites.get(color);
-  const el=document.createElement('canvas');
+  if(sprites.size>=32) sprites.clear();
+  const el=typeof document==='undefined' ? new OffscreenCanvas(80,80) : document.createElement('canvas');
   el.width=el.height=80;
   const c=el.getContext('2d');
   c.translate(40,40);

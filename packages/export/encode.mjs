@@ -2,13 +2,16 @@ import {init,frameAt} from '../scenes/physics/ring-flow.mjs';
 import {draw} from '../scenes/physics/draw.mjs';
 import {mp4} from './mp4.mjs';
 
+export const config={
+  codec:'avc1.4d4028',width:1080,height:960,framerate:30,bitrate:2200000,
+  hardwareAcceleration:'prefer-software',latencyMode:'realtime',avc:{format:'avc'}
+};
+
 export async function encode(input, progress=()=>{}, signal) {
   const started=performance.now(), state=init(input), recipe=state.recipe;
   const {width,height,fps,durationSec}=recipe, count=fps*durationSec;
-  const canvas=document.createElement('canvas');
+  const canvas=typeof document==='undefined' ? new OffscreenCanvas(width,height) : document.createElement('canvas');
   canvas.width=width; canvas.height=height;
-  const config={ codec:'avc1.4d4028', width,height,framerate:fps,bitrate:2200000,
-    hardwareAcceleration:'prefer-software',latencyMode:'realtime',avc:{format:'avc'} };
   if (!globalThis.VideoEncoder || !(await VideoEncoder.isConfigSupported(config)).supported)
     throw Error('Нужен браузер с кодированием H.264 через WebCodecs.');
   let avcC, failure, maxQueue=0, peakHeap=0;

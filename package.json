@@ -4,7 +4,11 @@
   "type": "module",
   "scripts": {
     "start": "node tools/server.mjs",
-    "test": "node --test tests/physics.test.mjs",
+    "test": "node --test tests/physics.test.mjs tests/editor.test.mjs",
+    "prepare:media": "node tools/render/prepare.mjs",
+    "test:flow": "node tests/e2e/flow.mjs",
+    "test:resilience": "node tools/standalone.mjs && node tests/e2e/resilience.mjs",
+    "test:minute": "node tests/e2e/minute.mjs",
     "test:trajectory": "node tests/e2e/compare.mjs",
     "test:page": "node tools/standalone.mjs && node tests/e2e/page.mjs",
     "render": "node tools/render/run.mjs",

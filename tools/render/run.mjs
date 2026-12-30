@@ -17,14 +17,14 @@ await withBrowser(async(page,url,version)=>{
       browserVersion:version,headless:true,recipeSha256:sha('content/ring-flow.json')};
     const name='zalip-ring-flow-'+seconds+'s-1080x960.mp4';
     const out=verify && !existsSync('outputs/'+name) ? 'samples/'+name : 'outputs/'+name;
-    await page.click('[data-sec="'+seconds+'"]');
+    await page.fill('#seconds',String(seconds));
     if(!verify) {
       const runs=process.argv.includes('--repeat')?2:1;
       report.runs=[];
       for(let j=0;j<runs;j++) {
         if(j) {
-          await page.click('[data-sec="'+(seconds===5?43:5)+'"]');
-          await page.click('[data-sec="'+seconds+'"]');
+          await page.fill('#seconds',seconds===5?'43':'5');
+          await page.fill('#seconds',String(seconds));
         }
         await page.click('#create');
         await page.waitForFunction(()=>!document.querySelector('#download').hidden ||

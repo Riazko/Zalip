@@ -132,7 +132,7 @@ export function step(s, seconds=dt) {
 
 export function frameAt(state, frame) {
   if (!Number.isInteger(frame) || frame<0 || frame>=state.recipe.fps*state.recipe.durationSec) throw RangeError('frame');
-  const tick=frame*4;
+  const tick=frame*(4*state.recipe.speed);
   if (state.tick>tick) state=init(state.recipe);
   while (state.tick<tick) step(state);
   return state;

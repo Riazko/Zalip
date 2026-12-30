@@ -1,6 +1,6 @@
 // Independent reader for the narrow single-chunk, non-fragmented MP4 profile used here.
 function check(ok,what) {if(!ok) throw Error('MP4: '+what);}
-function demux(buffer,seconds) {
+export function demux(buffer,seconds) {
   const view=new DataView(buffer);
   const u32=i=>view.getUint32(i), u16=i=>view.getUint16(i);
   const bytes=(a,b)=>new Uint8Array(buffer,a,b-a);

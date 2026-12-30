@@ -1,0 +1,168 @@
+{
+  "browser": "161.0.8219.4",
+  "errors": [],
+  "previewSeconds": 5,
+  "ready": {
+    "name": "zalip-ring-flow-30s-1080x960.mp4",
+    "sha256": "c4ce1a1bc436d3d60fdeaffd7527c7ca8e0b730f4d103234a699848b93af2ae9",
+    "file": {
+      "container": "MP4",
+      "codec": "avc1.4d4c20",
+      "width": 1080,
+      "height": 960,
+      "sar": "1:1",
+      "duration": 30,
+      "fps": 30,
+      "cfr": true,
+      "sampleCount": 900,
+      "trackTypes": [
+        "vide"
+      ],
+      "audioTracks": 0,
+      "keyframes": 15,
+      "bytes": 8221233,
+      "decodedFormat": "I420",
+      "decodedFrames": 900,
+      "compareMs": 9539,
+      "comparison": {
+        "resolution": "270x240",
+        "mae": 2.17517,
+        "maxMae": 2.36166,
+        "minMarginVsPrevious": 5.6673,
+        "minPreviewMotion": 6.70066,
+        "fullResolution": [
+          {
+            "frame": 0,
+            "mae": 0.97496,
+            "litPixels": 96785
+          },
+          {
+            "frame": 1,
+            "mae": 1.00868,
+            "litPixels": 96874
+          },
+          {
+            "frame": 15,
+            "mae": 1.29557,
+            "litPixels": 96769
+          },
+          {
+            "frame": 450,
+            "mae": 1.22118,
+            "litPixels": 96869
+          },
+          {
+            "frame": 878,
+            "mae": 1.26489,
+            "litPixels": 96947
+          },
+          {
+            "frame": 899,
+            "mae": 1.34689,
+            "litPixels": 96878
+          }
+        ]
+      }
+    }
+  },
+  "custom": {
+    "name": "zalip-ring-flow-2911045355-43s-1080x960.mp4",
+    "sha256": "276e637e6e25d8061a1d82d356e4c12282a2ce18691055b5c01dc790c0e9e561",
+    "stats": {
+      "elapsedMs": 8892,
+      "peakJsHeapBytes": null,
+      "maxQueue": 4,
+      "frames": 1290,
+      "bytes": 11784304,
+      "exits": 535,
+      "entries": 509,
+      "illegal": 0,
+      "worker": true,
+      "withCheckMs": 10020
+    },
+    "recipe": {
+      "schemaVersion": 1,
+      "sceneId": "ring-flow",
+      "sceneVersion": 2,
+      "presetId": "ring-flow-01",
+      "seed": 2911045355,
+      "durationSec": 43,
+      "width": 1080,
+      "height": 960,
+      "fps": 30,
+      "speed": 1.25,
+      "palette": [
+        "#000000",
+        "#74FFAB",
+        "#FF649A",
+        "#B1FFD9",
+        "#E83B89"
+      ],
+      "params": {
+        "ballCount": 104,
+        "gapDegrees": 45,
+        "direction": "counterclockwise"
+      }
+    },
+    "file": {
+      "container": "MP4",
+      "codec": "avc1.4d4c20",
+      "width": 1080,
+      "height": 960,
+      "sar": "1:1",
+      "duration": 43,
+      "fps": 30,
+      "cfr": true,
+      "sampleCount": 1290,
+      "trackTypes": [
+        "vide"
+      ],
+      "audioTracks": 0,
+      "keyframes": 22,
+      "bytes": 11784304,
+      "decodedFormat": "I420",
+      "decodedFrames": 1290,
+      "compareMs": 14909,
+      "comparison": {
+        "resolution": "270x240",
+        "mae": 2.46037,
+        "maxMae": 2.70478,
+        "minMarginVsPrevious": 7.18743,
+        "minPreviewMotion": 8.46701,
+        "fullResolution": [
+          {
+            "frame": 0,
+            "mae": 0.98277,
+            "litPixels": 109217
+          },
+          {
+            "frame": 1,
+            "mae": 1.02548,
+            "litPixels": 109258
+          },
+          {
+            "frame": 15,
+            "mae": 1.51752,
+            "litPixels": 109404
+          },
+          {
+            "frame": 645,
+            "mae": 1.70529,
+            "litPixels": 109171
+          },
+          {
+            "frame": 1268,
+            "mae": 1.75339,
+            "litPixels": 109244
+          },
+          {
+            "frame": 1289,
+            "mae": 1.53856,
+            "litPixels": 109260
+          }
+        ]
+      }
+    }
+  },
+  "favoritesAndDraft": true
+}

@@ -1,6 +1,8 @@
 """Check both saved MP4s using Blender's Video Sequence Editor in a clean session."""
 import bpy
 import json
+import sys
+import hashlib
 from pathlib import Path
 from array import array
 
@@ -21,10 +23,17 @@ scene.render.image_settings.file_format = 'PNG'
 scene.render.image_settings.color_mode = 'RGB'
 scene.render.image_settings.compression = 12
 editor = scene.sequence_editor_create()
-for seconds in [5, 43]:
-    path = root / 'outputs' / f'zalip-ring-flow-{seconds}s-1080x960.mp4'
-    if not path.exists():
-        path = root / 'samples' / path.name
+flow = '--flow' in sys.argv
+if flow:
+    manifest = json.loads((root / 'work' / 'export.json').read_text(encoding='utf-8'))
+for name, seconds in ([('ready',30),('custom',43)] if flow else [('short',5),('long',43)]):
+    if flow:
+        path = root / 'work' / (name + '.mp4')
+        assert hashlib.sha256(path.read_bytes()).hexdigest() == manifest[name]['sha256']
+    else:
+        path = root / 'outputs' / f'zalip-ring-flow-{seconds}s-1080x960.mp4'
+        if not path.exists():
+            path = root / 'samples' / path.name
     strip = editor.strips.new_movie('Ring', str(path), 1, 1, fit_method='ORIGINAL')
     strip.transform.offset_y = -480
     dims = [strip.elements[0].orig_width, strip.elements[0].orig_height]
@@ -34,6 +43,8 @@ for seconds in [5, 43]:
     clip = {'seconds': seconds, 'size': dims, 'frames': strip.frame_duration, 'fps': strip.fps,
             'scale': 1, 'offset_y': strip.transform.offset_y, 'checks': []}
     report['clips'].append(clip)
+    if flow:
+        clip.update(name=name, sha256=manifest[name]['sha256'])
     for i in [0, seconds*15, seconds*30-1]:
         scene.frame_set(i+1)
         file = work / f'{seconds}s-{i}.png'
@@ -53,5 +64,6 @@ for seconds in [5, 43]:
         clip['checks'].append({'frame':i, 'litPixels':len(indices),'bbox':bbox})
         bpy.data.images.remove(im)
     editor.strips.remove(strip)
-(root / 'reports' / 'blender.json').write_text(json.dumps(report,indent=2)+'\n', encoding='utf-8')
+result = 'blender-flow.json' if flow else 'blender.json'
+(root / 'reports' / result).write_text(json.dumps(report,indent=2)+'\n', encoding='utf-8')
 print('VSE OK')

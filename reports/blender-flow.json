@@ -1,0 +1,101 @@
+{
+  "blender": "5.2.5 LTS",
+  "avcodec": "62, 28, 100",
+  "project": [
+    1080,
+    1920
+  ],
+  "fps": 30,
+  "clips": [
+    {
+      "seconds": 30,
+      "size": [
+        1080,
+        960
+      ],
+      "frames": 900,
+      "fps": 30.0,
+      "scale": 1,
+      "offset_y": -480.0,
+      "checks": [
+        {
+          "frame": 0,
+          "litPixels": 102933,
+          "bbox": [
+            125,
+            1058,
+            954,
+            1888
+          ]
+        },
+        {
+          "frame": 450,
+          "litPixels": 103690,
+          "bbox": [
+            125,
+            1058,
+            954,
+            1888
+          ]
+        },
+        {
+          "frame": 899,
+          "litPixels": 103682,
+          "bbox": [
+            125,
+            1058,
+            954,
+            1888
+          ]
+        }
+      ],
+      "name": "ready",
+      "sha256": "c4ce1a1bc436d3d60fdeaffd7527c7ca8e0b730f4d103234a699848b93af2ae9"
+    },
+    {
+      "seconds": 43,
+      "size": [
+        1080,
+        960
+      ],
+      "frames": 1290,
+      "fps": 30.0,
+      "scale": 1,
+      "offset_y": -480.0,
+      "checks": [
+        {
+          "frame": 0,
+          "litPixels": 116191,
+          "bbox": [
+            125,
+            1058,
+            954,
+            1888
+          ]
+        },
+        {
+          "frame": 645,
+          "litPixels": 118135,
+          "bbox": [
+            125,
+            1058,
+            954,
+            1888
+          ]
+        },
+        {
+          "frame": 1289,
+          "litPixels": 117809,
+          "bbox": [
+            125,
+            1058,
+            954,
+            1888
+          ]
+        }
+      ],
+      "name": "custom",
+      "sha256": "276e637e6e25d8061a1d82d356e4c12282a2ce18691055b5c01dc790c0e9e561"
+    }
+  ]
+}

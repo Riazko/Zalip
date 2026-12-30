@@ -1,0 +1,44 @@
+{
+  "title": "Через прорезь",
+  "ending": "flow",
+  "source": "ring-flow-01",
+  "license": null,
+  "recipe": {
+    "schemaVersion": 1,
+    "sceneId": "ring-flow",
+    "sceneVersion": 2,
+    "presetId": "ring-flow-01",
+    "seed": 74192,
+    "durationSec": 30,
+    "width": 1080,
+    "height": 960,
+    "fps": 30,
+    "speed": 1,
+    "palette": [
+      "#000000",
+      "#FF487A",
+      "#36D9FF",
+      "#FFCE43",
+      "#64F29D"
+    ],
+    "params": {
+      "ballCount": 88,
+      "gapDegrees": 38,
+      "direction": "clockwise"
+    }
+  },
+  "ready": {
+    "file": "zalip-ring-flow-30s-1080x960.mp4",
+    "bytes": 8221233,
+    "sha256": "c4ce1a1bc436d3d60fdeaffd7527c7ca8e0b730f4d103234a699848b93af2ae9",
+    "duration": 30,
+    "frames": 900
+  },
+  "preview": {
+    "file": "ring-flow-preview.mp4",
+    "bytes": 1371565,
+    "sha256": "0ebec6a12708e878731a97823283f70e5d9f25fd09c91b2bf57fd179476c6a6e",
+    "duration": 5,
+    "frames": 150
+  }
+}
